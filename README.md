@@ -1,21 +1,21 @@
-# 🧮 Simple Python Calculator
+# 🧮 Calculadora Simples em Python
 
-Welcome to the Simple Calculator repository!
+Bem-vindo ao repositório da **Calculadora Simples em Python**!
 
-This project was developed with **Python** to practice programming fundamentals and improve my logical thinking. It is a console-based calculator that performs basic mathematical operations using user input.
+Este projeto foi desenvolvido com **Python** para praticar conceitos fundamentais de programação e aprimorar meu raciocínio lógico. É uma calculadora executada pelo terminal que realiza operações matemáticas básicas a partir dos dados informados pelo usuário.
 
-The project focuses on Python fundamentals such as variables, functions, conditional statements, and arithmetic operations.
+O projeto aborda conceitos fundamentais de Python, como variáveis, funções, estruturas condicionais e operações aritméticas.
 
-## Features
+## Funcionalidades
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* ⌨️ Console-based interaction
+* ➕ Adição
+* ➖ Subtração
+* ✖️ Multiplicação
+* ➗ Divisão
+* ⌨️ Interação pelo terminal
 
-## Purpose
+## Objetivo
 
-The main goal of this project was to strengthen my Python skills by building a simple but functional application. It is part of my learning journey and represents one of my first back-end programming projects.
+O principal objetivo deste projeto foi fortalecer meus conhecimentos em Python por meio do desenvolvimento de uma aplicação simples e funcional. Ele faz parte da minha jornada de aprendizado e representa um dos meus primeiros projetos voltados ao desenvolvimento back-end.
 
-Thank you for visiting my project! 🚀
+Obrigado por visitar meu projeto! 🚀
